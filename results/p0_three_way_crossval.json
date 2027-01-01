@@ -1,0 +1,62 @@
+[
+ {
+  "seed": 0,
+  "J_enum": 3830.3,
+  "J_benders": 6959.63,
+  "match": false
+ },
+ {
+  "seed": 1,
+  "J_enum": 662.46,
+  "J_benders": 6991.17,
+  "match": false
+ },
+ {
+  "seed": 2,
+  "J_enum": 2596.37,
+  "J_benders": 7069.44,
+  "match": false
+ },
+ {
+  "seed": 3,
+  "J_enum": 2787.19,
+  "J_benders": 7016.22,
+  "match": false
+ },
+ {
+  "seed": 4,
+  "J_enum": 1270.01,
+  "J_benders": 7066.97,
+  "match": false
+ },
+ {
+  "seed": 5,
+  "J_enum": 3253.53,
+  "J_benders": 7073.5,
+  "match": false
+ },
+ {
+  "seed": 6,
+  "J_enum": 1369.9,
+  "J_benders": 7154.91,
+  "match": false
+ },
+ {
+  "seed": 7,
+  "J_enum": 27.09,
+  "J_benders": 7112.71,
+  "match": false
+ },
+ {
+  "seed": 8,
+  "J_enum": 1700.9,
+  "J_benders": 7149.59,
+  "match": false
+ },
+ {
+  "seed": 9,
+  "J_enum": 1416.55,
+  "J_benders": 7179.93,
+  "match": false
+ }
+]
