@@ -1,0 +1,98 @@
+[
+ {
+  "n_cells": 1,
+  "radius": 1.5,
+  "served_spat_trained": 0.292,
+  "served_ind_trained": 0.267,
+  "mismatch_cost": 0.024,
+  "jaccard": 0.348
+ },
+ {
+  "n_cells": 1,
+  "radius": 3.0,
+  "served_spat_trained": 0.257,
+  "served_ind_trained": 0.269,
+  "mismatch_cost": -0.012,
+  "jaccard": 0.318
+ },
+ {
+  "n_cells": 1,
+  "radius": 5.0,
+  "served_spat_trained": 0.273,
+  "served_ind_trained": 0.27,
+  "mismatch_cost": 0.003,
+  "jaccard": 0.364
+ },
+ {
+  "n_cells": 2,
+  "radius": 1.5,
+  "served_spat_trained": 0.244,
+  "served_ind_trained": 0.263,
+  "mismatch_cost": -0.02,
+  "jaccard": 0.25
+ },
+ {
+  "n_cells": 2,
+  "radius": 3.0,
+  "served_spat_trained": 0.259,
+  "served_ind_trained": 0.266,
+  "mismatch_cost": -0.006,
+  "jaccard": 0.25
+ },
+ {
+  "n_cells": 2,
+  "radius": 5.0,
+  "served_spat_trained": 0.248,
+  "served_ind_trained": 0.278,
+  "mismatch_cost": -0.03,
+  "jaccard": 0.333
+ },
+ {
+  "n_cells": 4,
+  "radius": 1.5,
+  "served_spat_trained": 0.297,
+  "served_ind_trained": 0.273,
+  "mismatch_cost": 0.023,
+  "jaccard": 0.476
+ },
+ {
+  "n_cells": 4,
+  "radius": 3.0,
+  "served_spat_trained": 0.255,
+  "served_ind_trained": 0.275,
+  "mismatch_cost": -0.02,
+  "jaccard": 0.304
+ },
+ {
+  "n_cells": 4,
+  "radius": 5.0,
+  "served_spat_trained": 0.251,
+  "served_ind_trained": 0.276,
+  "mismatch_cost": -0.025,
+  "jaccard": 0.3
+ },
+ {
+  "n_cells": 8,
+  "radius": 1.5,
+  "served_spat_trained": 0.259,
+  "served_ind_trained": 0.27,
+  "mismatch_cost": -0.011,
+  "jaccard": 0.304
+ },
+ {
+  "n_cells": 8,
+  "radius": 3.0,
+  "served_spat_trained": 0.231,
+  "served_ind_trained": 0.277,
+  "mismatch_cost": -0.046,
+  "jaccard": 0.238
+ },
+ {
+  "n_cells": 8,
+  "radius": 5.0,
+  "served_spat_trained": 0.283,
+  "served_ind_trained": 0.293,
+  "mismatch_cost": -0.01,
+  "jaccard": 0.25
+ }
+]
