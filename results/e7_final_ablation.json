@@ -1,0 +1,35 @@
+[
+ {
+  "variant": "A1 Conventional Benders (\u03b7=0 cold)",
+  "inc_5": 162683.8,
+  "inc_10": 93648.0,
+  "inc_final": 83199.8,
+  "n_corr": 13,
+  "served_loss": 0.747,
+  "worst_unserved": 0.264,
+  "second_worst": 0.258,
+  "rounds_used": 15
+ },
+ {
+  "variant": "A5 CVaR no warm (\u03b7=5 cold)",
+  "inc_5": 195175.5,
+  "inc_10": 121902.5,
+  "inc_final": 77384.9,
+  "n_corr": 23,
+  "served_loss": 0.736,
+  "worst_unserved": 0.301,
+  "second_worst": 0.26,
+  "rounds_used": 15
+ },
+ {
+  "variant": "A9 full FLOW-RC (\u03b7=5 + in-city warm)",
+  "inc_5": 112721.6,
+  "inc_10": 112721.6,
+  "inc_final": 77384.9,
+  "n_corr": 23,
+  "served_loss": 0.736,
+  "worst_unserved": 0.301,
+  "second_worst": 0.26,
+  "rounds_used": 15
+ }
+]
