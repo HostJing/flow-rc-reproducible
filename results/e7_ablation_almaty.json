@@ -1,0 +1,24 @@
+[
+ {
+  "eta": 0.0,
+  "rounds": 25,
+  "best_obj": 116124.4,
+  "wall_s": 26.8,
+  "n_corr": 13,
+  "served_share": 0.706,
+  "worst_unserved": 0.327,
+  "cuts": 150,
+  "variant": "A1/A7 \u7eaf\u671f\u671b\uff08\u65e0 CVaR\uff09"
+ },
+ {
+  "eta": 5.0,
+  "rounds": 25,
+  "best_obj": 116124.4,
+  "wall_s": 27.0,
+  "n_corr": 13,
+  "served_share": 0.706,
+  "worst_unserved": 0.327,
+  "cuts": 150,
+  "variant": "A9 CVaR \u03b7=5 \u03b1=0.9"
+ }
+]
