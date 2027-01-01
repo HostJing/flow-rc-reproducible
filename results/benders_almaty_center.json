@@ -1,0 +1,143 @@
+{
+ "city": "almaty_center",
+ "rounds": 12,
+ "history": [
+  {
+   "it": 0,
+   "lb": 0.0,
+   "second_stage_sim": 686.0446172558791,
+   "unserved_sim": 0.0,
+   "cuts": 6,
+   "loss_cuts": 0,
+   "added": 6,
+   "n_corr": 0,
+   "elapsed": 0.027766942977905273
+  },
+  {
+   "it": 1,
+   "lb": 5.0,
+   "second_stage_sim": 595.1232263641659,
+   "unserved_sim": 0.0,
+   "cuts": 12,
+   "loss_cuts": 0,
+   "added": 6,
+   "n_corr": 5,
+   "elapsed": 0.05919480323791504
+  },
+  {
+   "it": 2,
+   "lb": 8.0,
+   "second_stage_sim": 471.14938335284285,
+   "unserved_sim": 0.0,
+   "cuts": 18,
+   "loss_cuts": 0,
+   "added": 6,
+   "n_corr": 8,
+   "elapsed": 0.08847856521606445
+  },
+  {
+   "it": 3,
+   "lb": 11.0,
+   "second_stage_sim": 437.96112796621327,
+   "unserved_sim": 0.0,
+   "cuts": 24,
+   "loss_cuts": 0,
+   "added": 6,
+   "n_corr": 11,
+   "elapsed": 0.14828276634216309
+  },
+  {
+   "it": 4,
+   "lb": 13.93320256879541,
+   "second_stage_sim": 405.996431012141,
+   "unserved_sim": 0.0,
+   "cuts": 30,
+   "loss_cuts": 0,
+   "added": 6,
+   "n_corr": 13,
+   "elapsed": 0.23700332641601562
+  },
+  {
+   "it": 5,
+   "lb": 75.38391011400766,
+   "second_stage_sim": 294.0,
+   "unserved_sim": 0.0,
+   "cuts": 35,
+   "loss_cuts": 0,
+   "added": 5,
+   "n_corr": 9,
+   "elapsed": 0.31276941299438477
+  },
+  {
+   "it": 6,
+   "lb": 316.8,
+   "second_stage_sim": 521.8422785822386,
+   "unserved_sim": 0.0,
+   "cuts": 41,
+   "loss_cuts": 0,
+   "added": 6,
+   "n_corr": 6,
+   "elapsed": 0.3505513668060303
+  },
+  {
+   "it": 7,
+   "lb": 317.06631511574363,
+   "second_stage_sim": 378.9282669470863,
+   "unserved_sim": 0.0,
+   "cuts": 46,
+   "loss_cuts": 0,
+   "added": 5,
+   "n_corr": 6,
+   "elapsed": 0.41118717193603516
+  },
+  {
+   "it": 8,
+   "lb": 318.96817092515397,
+   "second_stage_sim": 355.7450750960558,
+   "unserved_sim": 0.0,
+   "cuts": 51,
+   "loss_cuts": 0,
+   "added": 5,
+   "n_corr": 8,
+   "elapsed": 0.4665994644165039
+  },
+  {
+   "it": 9,
+   "lb": 319.96817092515397,
+   "second_stage_sim": 324.75466986753054,
+   "unserved_sim": 0.0,
+   "cuts": 56,
+   "loss_cuts": 0,
+   "added": 5,
+   "n_corr": 9,
+   "elapsed": 0.513267993927002
+  },
+  {
+   "it": 10,
+   "lb": 320.8,
+   "second_stage_sim": 325.66317709530574,
+   "unserved_sim": 0.0,
+   "cuts": 61,
+   "loss_cuts": 0,
+   "added": 5,
+   "n_corr": 10,
+   "elapsed": 0.5630512237548828
+  },
+  {
+   "it": 11,
+   "lb": 325.0,
+   "second_stage_sim": 294.0,
+   "unserved_sim": 0.0,
+   "cuts": 61,
+   "loss_cuts": 0,
+   "added": 0,
+   "n_corr": 10,
+   "elapsed": 0.6200549602508545
+  }
+ ],
+ "total_cuts": 61,
+ "total_loss_cuts": 0,
+ "eta": 5.0,
+ "alpha": 0.9,
+ "wall_s": 0.6200990676879883
+}
