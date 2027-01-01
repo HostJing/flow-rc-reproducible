@@ -1,0 +1,134 @@
+[
+  {
+    "eta": 0.0,
+    "switched": 0,
+    "mean_served": 0.75221,
+    "mean_cvar": 0.44745
+  },
+  {
+    "eta": 20.0,
+    "switched": 0,
+    "mean_served": 0.75221,
+    "mean_cvar": 0.44745
+  },
+  {
+    "eta": 100.0,
+    "switched": 0,
+    "mean_served": 0.75221,
+    "mean_cvar": 0.44745
+  },
+  {
+    "eta": 492.94,
+    "switched": 0,
+    "mean_served": 0.75221,
+    "mean_cvar": 0.44745
+  },
+  {
+    "eta": 493.94,
+    "switched": 1,
+    "mean_served": 0.75121,
+    "mean_cvar": 0.42767
+  },
+  {
+    "eta": 500.0,
+    "switched": 1,
+    "mean_served": 0.75121,
+    "mean_cvar": 0.42767
+  },
+  {
+    "eta": 2374.47,
+    "switched": 1,
+    "mean_served": 0.75121,
+    "mean_cvar": 0.42767
+  },
+  {
+    "eta": 2375.47,
+    "switched": 2,
+    "mean_served": 0.74577,
+    "mean_cvar": 0.40588
+  },
+  {
+    "eta": 2500.0,
+    "switched": 2,
+    "mean_served": 0.74577,
+    "mean_cvar": 0.40588
+  },
+  {
+    "eta": 6180.46,
+    "switched": 2,
+    "mean_served": 0.74577,
+    "mean_cvar": 0.40588
+  },
+  {
+    "eta": 6181.46,
+    "switched": 3,
+    "mean_served": 0.74559,
+    "mean_cvar": 0.4056
+  },
+  {
+    "eta": 12664.78,
+    "switched": 3,
+    "mean_served": 0.74559,
+    "mean_cvar": 0.4056
+  },
+  {
+    "eta": 12665.78,
+    "switched": 4,
+    "mean_served": 0.73431,
+    "mean_cvar": 0.39717
+  },
+  {
+    "eta": 15000.0,
+    "switched": 4,
+    "mean_served": 0.73431,
+    "mean_cvar": 0.39717
+  },
+  {
+    "eta": 16619.67,
+    "switched": 4,
+    "mean_served": 0.73431,
+    "mean_cvar": 0.39717
+  },
+  {
+    "eta": 16620.67,
+    "switched": 5,
+    "mean_served": 0.72359,
+    "mean_cvar": 0.39104
+  },
+  {
+    "eta": 22124.92,
+    "switched": 5,
+    "mean_served": 0.72359,
+    "mean_cvar": 0.39104
+  },
+  {
+    "eta": 22125.92,
+    "switched": 6,
+    "mean_served": 0.71073,
+    "mean_cvar": 0.38552
+  },
+  {
+    "eta": 61549.18,
+    "switched": 6,
+    "mean_served": 0.71073,
+    "mean_cvar": 0.38552
+  },
+  {
+    "eta": 61550.18,
+    "switched": 7,
+    "mean_served": 0.68701,
+    "mean_cvar": 0.38187
+  },
+  {
+    "eta": 70000.0,
+    "switched": 7,
+    "mean_served": 0.68701,
+    "mean_cvar": 0.38187
+  },
+  {
+    "eta": 100000.0,
+    "switched": 7,
+    "mean_served": 0.68701,
+    "mean_cvar": 0.38187
+  }
+]
