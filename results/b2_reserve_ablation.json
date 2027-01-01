@@ -1,0 +1,22 @@
+[
+ {
+  "allow_reserve": false,
+  "rounds": 12,
+  "obj": 2547923.1,
+  "n_corr": 28,
+  "reserve_total": 0.0,
+  "served": 0.115,
+  "worst_unserved": 0.888,
+  "variant": "A8 \u65e0\u5907\u7528\u5bb9\u91cf\uff08\u5168\u9884\u7b97\u4e70\u8d70\u5eca\uff09"
+ },
+ {
+  "allow_reserve": true,
+  "rounds": 12,
+  "obj": 2547923.1,
+  "n_corr": 28,
+  "reserve_total": 0.0,
+  "served": 0.115,
+  "worst_unserved": 0.888,
+  "variant": "A9 \u8054\u5408 (y, r) \u8bbe\u8ba1"
+ }
+]
