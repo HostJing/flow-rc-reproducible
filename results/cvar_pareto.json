@@ -1,0 +1,51 @@
+[
+ {
+  "eta": 0,
+  "served": 0.0676,
+  "CVaR90": 0.9422,
+  "n_corr": 10,
+  "budget_used": 10.0
+ },
+ {
+  "eta": 1,
+  "served": 0.0634,
+  "CVaR90": 0.9457,
+  "n_corr": 10,
+  "budget_used": 10.0
+ },
+ {
+  "eta": 2,
+  "served": 0.0637,
+  "CVaR90": 0.9522,
+  "n_corr": 10,
+  "budget_used": 10.0
+ },
+ {
+  "eta": 5,
+  "served": 0.0637,
+  "CVaR90": 0.9522,
+  "n_corr": 10,
+  "budget_used": 10.0
+ },
+ {
+  "eta": 10,
+  "served": 0.0634,
+  "CVaR90": 0.9523,
+  "n_corr": 10,
+  "budget_used": 10.0
+ },
+ {
+  "eta": 20,
+  "served": 0.0634,
+  "CVaR90": 0.9523,
+  "n_corr": 10,
+  "budget_used": 10.0
+ },
+ {
+  "eta": 50,
+  "served": 0.0634,
+  "CVaR90": 0.9523,
+  "n_corr": 10,
+  "budget_used": 10.0
+ }
+]
