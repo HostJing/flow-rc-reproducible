@@ -1,0 +1,217 @@
+{
+ "synthetic_surface": {
+  "inf_k0": {
+   "ff": "inf",
+   "k": 0,
+   "lambda_ind": 32988.94,
+   "mean_lambda_ind": 32988.94,
+   "lambda_spat": 32120.81,
+   "mean_lambda_spat": 32771.91
+  },
+  "inf_k10": {
+   "ff": "inf",
+   "k": 10,
+   "lambda_ind": 32988.94,
+   "mean_lambda_ind": 32988.94,
+   "lambda_spat": 32120.81,
+   "mean_lambda_spat": 32771.91
+  },
+  "inf_k20": {
+   "ff": "inf",
+   "k": 20,
+   "lambda_ind": 32988.94,
+   "mean_lambda_ind": 32988.94,
+   "lambda_spat": 32120.81,
+   "mean_lambda_spat": 32771.91
+  },
+  "inf_k40": {
+   "ff": "inf",
+   "k": 40,
+   "lambda_ind": 32988.94,
+   "mean_lambda_ind": 32988.94,
+   "lambda_spat": 32120.81,
+   "mean_lambda_spat": 32771.91
+  },
+  "2.0x_k0": {
+   "ff": "2.0x",
+   "k": 0,
+   "lambda_ind": 30384.67,
+   "mean_lambda_ind": 30384.69,
+   "lambda_spat": 30384.62,
+   "mean_lambda_spat": 30384.67
+  },
+  "2.0x_k10": {
+   "ff": "2.0x",
+   "k": 10,
+   "lambda_ind": 30384.67,
+   "mean_lambda_ind": 30384.69,
+   "lambda_spat": 30384.62,
+   "mean_lambda_spat": 30384.67
+  },
+  "2.0x_k20": {
+   "ff": "2.0x",
+   "k": 20,
+   "lambda_ind": 30384.67,
+   "mean_lambda_ind": 30384.69,
+   "lambda_spat": 30384.62,
+   "mean_lambda_spat": 30384.67
+  },
+  "2.0x_k40": {
+   "ff": "2.0x",
+   "k": 40,
+   "lambda_ind": 30384.67,
+   "mean_lambda_ind": 30384.69,
+   "lambda_spat": 30384.62,
+   "mean_lambda_spat": 30384.67
+  },
+  "1.0x_k0": {
+   "ff": "1.0x",
+   "k": 0,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "1.0x_k10": {
+   "ff": "1.0x",
+   "k": 10,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "1.0x_k20": {
+   "ff": "1.0x",
+   "k": 20,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "1.0x_k40": {
+   "ff": "1.0x",
+   "k": 40,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.5x_k0": {
+   "ff": "0.5x",
+   "k": 0,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.5x_k10": {
+   "ff": "0.5x",
+   "k": 10,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.5x_k20": {
+   "ff": "0.5x",
+   "k": 20,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.5x_k40": {
+   "ff": "0.5x",
+   "k": 40,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.25x_k0": {
+   "ff": "0.25x",
+   "k": 0,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.25x_k10": {
+   "ff": "0.25x",
+   "k": 10,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.25x_k20": {
+   "ff": "0.25x",
+   "k": 20,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  },
+  "0.25x_k40": {
+   "ff": "0.25x",
+   "k": 40,
+   "lambda_ind": 30384.66,
+   "mean_lambda_ind": 30384.68,
+   "lambda_spat": 30384.61,
+   "mean_lambda_spat": 30384.66
+  }
+ },
+ "real_cities": {
+  "almaty_center": [
+   {
+    "scenario": "nominal",
+    "lambda": 9952.6627,
+    "recoverable": true
+   },
+   {
+    "scenario": "sc0",
+    "lambda": 9951.606,
+    "recoverable": true
+   },
+   {
+    "scenario": "sc1",
+    "lambda": 9952.6627,
+    "recoverable": true
+   }
+  ],
+  "shenzhen_nanshan": [
+   {
+    "scenario": "nominal",
+    "lambda": 19157.5379,
+    "recoverable": true
+   },
+   {
+    "scenario": "sc0",
+    "lambda": 19157.4368,
+    "recoverable": true
+   },
+   {
+    "scenario": "sc1",
+    "lambda": 19157.3126,
+    "recoverable": true
+   }
+  ],
+  "los_angeles": [
+   {
+    "scenario": "nominal",
+    "lambda": 31746.6476,
+    "recoverable": true
+   },
+   {
+    "scenario": "sc0",
+    "lambda": 31746.6476,
+    "recoverable": true
+   },
+   {
+    "scenario": "sc1",
+    "lambda": 31746.6476,
+    "recoverable": true
+   }
+  ]
+ }
+}
