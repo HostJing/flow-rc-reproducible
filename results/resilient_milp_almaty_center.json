@@ -1,0 +1,88 @@
+{
+ "no_corridors_loss": 0.8554850062087951,
+ "lambda_0.0": {
+  "n_corridors": 15,
+  "expected_loss": 0.15867350680862471,
+  "chosen": [
+   "33ffff_0->2bffff_0",
+   "03ffff_1->1bffff_1",
+   "0fffff_1->0bffff_1",
+   "b7ffff_1->43ffff_1",
+   "a7ffff_1->cfffff_1",
+   "cfffff_1->03ffff_1",
+   "d7ffff_1->d7ffff_0",
+   "63ffff_0->63ffff_1",
+   "63ffff_1->67ffff_1",
+   "8bffff_0->8bffff_1",
+   "8bffff_1->c7ffff_1",
+   "8bffff_1->13ffff_1",
+   "a7ffff_1->d7ffff_1",
+   "8fffff_0->9bffff_0",
+   "9bffff_0->63ffff_0"
+  ]
+ },
+ "lambda_0.25": {
+  "n_corridors": 15,
+  "expected_loss": 0.15867350680862471,
+  "chosen": [
+   "33ffff_0->2bffff_0",
+   "03ffff_1->1bffff_1",
+   "0fffff_1->0bffff_1",
+   "b7ffff_1->43ffff_1",
+   "a7ffff_1->cfffff_1",
+   "cfffff_1->03ffff_1",
+   "d7ffff_1->d7ffff_0",
+   "63ffff_0->63ffff_1",
+   "63ffff_1->67ffff_1",
+   "8bffff_0->8bffff_1",
+   "8bffff_1->c7ffff_1",
+   "8bffff_1->13ffff_1",
+   "a7ffff_1->d7ffff_1",
+   "8fffff_0->9bffff_0",
+   "9bffff_0->63ffff_0"
+  ]
+ },
+ "lambda_0.5": {
+  "n_corridors": 15,
+  "expected_loss": 0.15867350680862471,
+  "chosen": [
+   "33ffff_0->2bffff_0",
+   "03ffff_1->1bffff_1",
+   "0fffff_1->0bffff_1",
+   "b7ffff_1->43ffff_1",
+   "a7ffff_1->cfffff_1",
+   "cfffff_1->03ffff_1",
+   "d7ffff_1->d7ffff_0",
+   "63ffff_0->63ffff_1",
+   "63ffff_1->67ffff_1",
+   "8bffff_0->8bffff_1",
+   "8bffff_1->c7ffff_1",
+   "8bffff_1->13ffff_1",
+   "a7ffff_1->d7ffff_1",
+   "8fffff_0->9bffff_0",
+   "9bffff_0->63ffff_0"
+  ]
+ },
+ "lambda_1.0": {
+  "n_corridors": 15,
+  "expected_loss": 0.15867350680862471,
+  "chosen": [
+   "33ffff_0->2bffff_0",
+   "03ffff_1->1bffff_1",
+   "0fffff_1->0bffff_1",
+   "b7ffff_1->43ffff_1",
+   "a7ffff_1->cfffff_1",
+   "cfffff_1->03ffff_1",
+   "d7ffff_1->d7ffff_0",
+   "63ffff_0->63ffff_1",
+   "63ffff_1->67ffff_1",
+   "8bffff_0->8bffff_1",
+   "8bffff_1->c7ffff_1",
+   "8bffff_1->13ffff_1",
+   "a7ffff_1->d7ffff_1",
+   "8fffff_0->9bffff_0",
+   "9bffff_0->63ffff_0"
+  ]
+ },
+ "wall_s": 119.6303174495697
+}
