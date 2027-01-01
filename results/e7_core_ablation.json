@@ -1,0 +1,26 @@
+{
+ "no_corridors": 0.0129,
+ "results": [
+  {
+   "variant": "A1 eta=0 (expectation only)",
+   "eta": 0.0,
+   "served": 0.0685,
+   "n_corr": 15,
+   "budget_used": 15.0
+  },
+  {
+   "variant": "A5 CVaR eta=5",
+   "eta": 5.0,
+   "served": 0.0685,
+   "n_corr": 15,
+   "budget_used": 15.0
+  },
+  {
+   "variant": "A9b CVaR eta=20",
+   "eta": 20.0,
+   "served": 0.0592,
+   "n_corr": 15,
+   "budget_used": 15.0
+  }
+ ]
+}
