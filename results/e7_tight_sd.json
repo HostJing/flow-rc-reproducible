@@ -1,0 +1,29 @@
+[
+ {
+  "eta": 0.0,
+  "best_obj": 1270878.2,
+  "n_corr": 60,
+  "served": 0.127,
+  "worst_unserved_p80": 0.873,
+  "wall_s": 1149.7,
+  "variant": "A1 \u65e0 CVaR"
+ },
+ {
+  "eta": 5.0,
+  "best_obj": 1270878.2,
+  "n_corr": 60,
+  "served": 0.127,
+  "worst_unserved_p80": 0.873,
+  "wall_s": 955.6,
+  "variant": "A9 CVaR \u03b7=5"
+ },
+ {
+  "eta": 20.0,
+  "best_obj": 1270878.2,
+  "n_corr": 60,
+  "served": 0.127,
+  "worst_unserved_p80": 0.873,
+  "wall_s": 955.4,
+  "variant": "A9b \u03b7=20"
+ }
+]
