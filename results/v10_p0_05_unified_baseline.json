@@ -1,0 +1,72 @@
+[
+ {
+  "seed": 0,
+  "J_arcflow_yr": 4642.9235,
+  "n_corr": 2,
+  "total_invest": 7.4,
+  "budget_ok": true
+ },
+ {
+  "seed": 1,
+  "J_arcflow_yr": 428.3172,
+  "n_corr": 3,
+  "total_invest": 7.6,
+  "budget_ok": true
+ },
+ {
+  "seed": 2,
+  "J_arcflow_yr": 3695.6962,
+  "n_corr": 3,
+  "total_invest": 7.2,
+  "budget_ok": true
+ },
+ {
+  "seed": 3,
+  "J_arcflow_yr": 4535.7735,
+  "n_corr": 2,
+  "total_invest": 7.4,
+  "budget_ok": true
+ },
+ {
+  "seed": 4,
+  "J_arcflow_yr": 2015.9165,
+  "n_corr": 3,
+  "total_invest": 7.6,
+  "budget_ok": true
+ },
+ {
+  "seed": 5,
+  "J_arcflow_yr": 4171.8033,
+  "n_corr": 2,
+  "total_invest": 7.4,
+  "budget_ok": true
+ },
+ {
+  "seed": 6,
+  "J_arcflow_yr": 1682.6298,
+  "n_corr": 3,
+  "total_invest": 7.6,
+  "budget_ok": true
+ },
+ {
+  "seed": 7,
+  "J_arcflow_yr": 37.8398,
+  "n_corr": 3,
+  "total_invest": 7.6,
+  "budget_ok": true
+ },
+ {
+  "seed": 8,
+  "J_arcflow_yr": 1979.0743,
+  "n_corr": 3,
+  "total_invest": 7.6,
+  "budget_ok": true
+ },
+ {
+  "seed": 9,
+  "J_arcflow_yr": 1912.8082,
+  "n_corr": 3,
+  "total_invest": 7.6,
+  "budget_ok": true
+ }
+]
