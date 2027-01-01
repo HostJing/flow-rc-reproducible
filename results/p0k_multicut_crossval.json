@@ -1,0 +1,82 @@
+[
+ {
+  "seed": 0,
+  "J_enum_r_opt": 2800.74,
+  "J_multicut_benders": 4344.27,
+  "benders_iters": 4,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 1,
+  "J_enum_r_opt": 34.96,
+  "J_multicut_benders": 1019.88,
+  "benders_iters": 5,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 2,
+  "J_enum_r_opt": 1931.56,
+  "J_multicut_benders": 2842.4,
+  "benders_iters": 5,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 3,
+  "J_enum_r_opt": 2627.75,
+  "J_multicut_benders": 4627.42,
+  "benders_iters": 3,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 4,
+  "J_enum_r_opt": 926.86,
+  "J_multicut_benders": 1270.01,
+  "benders_iters": 4,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 5,
+  "J_enum_r_opt": 1172.75,
+  "J_multicut_benders": 2937.7,
+  "benders_iters": 3,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 6,
+  "J_enum_r_opt": 176.85,
+  "J_multicut_benders": 1044.46,
+  "benders_iters": 5,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 7,
+  "J_enum_r_opt": 26.74,
+  "J_multicut_benders": 27.0,
+  "benders_iters": 7,
+  "benders_converged": "True",
+  "match": true
+ },
+ {
+  "seed": 8,
+  "J_enum_r_opt": 116.89,
+  "J_multicut_benders": 2022.79,
+  "benders_iters": 6,
+  "benders_converged": "True",
+  "match": false
+ },
+ {
+  "seed": 9,
+  "J_enum_r_opt": 702.9,
+  "J_multicut_benders": 1525.09,
+  "benders_iters": 4,
+  "benders_converged": "True",
+  "match": false
+ }
+]
