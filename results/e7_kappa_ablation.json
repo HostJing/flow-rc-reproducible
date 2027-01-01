@@ -1,0 +1,29 @@
+[
+ {
+  "variant": "A1 eta=0 (expectation)",
+  "eta": 0.0,
+  "mean_served": 0.0395,
+  "min_kappa": 0.0,
+  "worst_unserved": 0.9649,
+  "n_corr": 10,
+  "wall_s": 349.7
+ },
+ {
+  "variant": "A5 eta=5 (risk-aware)",
+  "eta": 5.0,
+  "mean_served": 0.0145,
+  "min_kappa": 0.2308,
+  "worst_unserved": 0.989,
+  "n_corr": 10,
+  "wall_s": 350.7
+ },
+ {
+  "variant": "A9b eta=20 (strong risk)",
+  "eta": 20.0,
+  "mean_served": 0.0146,
+  "min_kappa": 0.2308,
+  "worst_unserved": 0.9891,
+  "n_corr": 10,
+  "wall_s": 257.8
+ }
+]
