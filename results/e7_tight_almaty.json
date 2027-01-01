@@ -1,0 +1,32 @@
+[
+ {
+  "eta": 0.0,
+  "rounds": 25,
+  "best_obj": 62425.8,
+  "n_corr": 10,
+  "served": 0.876,
+  "worst_unserved_p80": 0.138,
+  "wall_s": 20.4,
+  "variant": "A1 \u65e0 CVaR"
+ },
+ {
+  "eta": 5.0,
+  "rounds": 25,
+  "best_obj": 62425.8,
+  "n_corr": 10,
+  "served": 0.876,
+  "worst_unserved_p80": 0.138,
+  "wall_s": 20.3,
+  "variant": "A9 CVaR \u03b7=5"
+ },
+ {
+  "eta": 20.0,
+  "rounds": 25,
+  "best_obj": 62425.8,
+  "n_corr": 10,
+  "served": 0.876,
+  "worst_unserved_p80": 0.138,
+  "wall_s": 24.2,
+  "variant": "A9b CVaR \u03b7=20"
+ }
+]
