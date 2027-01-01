@@ -1,0 +1,70 @@
+{
+ "e7_a": [
+  {
+   "variant": "A1 eta=0",
+   "eta": 0.0,
+   "served": 0.0667,
+   "CVaR90": 0.9453,
+   "worst_unserved": 0.9453,
+   "n_corr": 10
+  },
+  {
+   "variant": "A5 eta=5",
+   "eta": 5.0,
+   "served": 0.0649,
+   "CVaR90": 0.9482,
+   "worst_unserved": 0.9482,
+   "n_corr": 10
+  },
+  {
+   "variant": "A9b eta=20",
+   "eta": 20.0,
+   "served": 0.0649,
+   "CVaR90": 0.9482,
+   "worst_unserved": 0.9482,
+   "n_corr": 10
+  }
+ ],
+ "e7_b": [
+  {
+   "k": 0,
+   "served": 0.0417,
+   "kappa": 0.0761
+  },
+  {
+   "k": 10,
+   "served": 0.0428,
+   "kappa": 0.0
+  },
+  {
+   "k": 20,
+   "served": 0.0564,
+   "kappa": 0.0
+  },
+  {
+   "k": 30,
+   "served": 0.0748,
+   "kappa": 0.0
+  }
+ ],
+ "e7_c": [
+  {
+   "variant": "A1 baseline",
+   "served": 0.0667,
+   "kappa": 0.0,
+   "n_corr": 10
+  },
+  {
+   "variant": "A5 CVaR only",
+   "served": 0.0649,
+   "kappa": 0.0,
+   "n_corr": 10
+  },
+  {
+   "variant": "A9 CVaR+kappa",
+   "served": 0.0419,
+   "kappa": 0.0648,
+   "n_corr": 10
+  }
+ ]
+}
