@@ -1,0 +1,17 @@
+{
+ "no_corridors_served": 0.006,
+ "results": [
+  {
+   "label": "A1-exp",
+   "served": 0.006,
+   "n_corr": 0
+  },
+  {
+   "label": "A5-CVaR",
+   "served": 0.006,
+   "n_corr": 0
+  }
+ ],
+ "ff_cap": 0.9,
+ "demand_scale": 0.5
+}
