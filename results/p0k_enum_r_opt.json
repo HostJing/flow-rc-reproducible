@@ -1,0 +1,62 @@
+[
+ {
+  "seed": 0,
+  "J_enum_r_opt": 2800.74,
+  "J_benders": 4341.27,
+  "match": false
+ },
+ {
+  "seed": 1,
+  "J_enum_r_opt": 34.94,
+  "J_benders": 972.98,
+  "match": false
+ },
+ {
+  "seed": 2,
+  "J_enum_r_opt": 1931.56,
+  "J_benders": 3056.82,
+  "match": false
+ },
+ {
+  "seed": 3,
+  "J_enum_r_opt": 2627.75,
+  "J_benders": 4623.42,
+  "match": false
+ },
+ {
+  "seed": 4,
+  "J_enum_r_opt": 367.0,
+  "J_benders": 1270.01,
+  "match": false
+ },
+ {
+  "seed": 5,
+  "J_enum_r_opt": 1172.75,
+  "J_benders": 2934.5,
+  "match": false
+ },
+ {
+  "seed": 6,
+  "J_enum_r_opt": 176.85,
+  "J_benders": 1043.46,
+  "match": false
+ },
+ {
+  "seed": 7,
+  "J_enum_r_opt": 26.74,
+  "J_benders": 26.0,
+  "match": false
+ },
+ {
+  "seed": 8,
+  "J_enum_r_opt": 116.89,
+  "J_benders": 1352.93,
+  "match": false
+ },
+ {
+  "seed": 9,
+  "J_enum_r_opt": 702.9,
+  "J_benders": 1157.45,
+  "match": false
+ }
+]
