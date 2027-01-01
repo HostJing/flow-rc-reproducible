@@ -1,0 +1,100 @@
+[
+ {
+  "variant": "A-cold",
+  "wall_s": 1.1,
+  "incumbent_history": [
+   {
+    "round": 1,
+    "objective": 35685.37
+   },
+   {
+    "round": 2,
+    "objective": 21224.98
+   },
+   {
+    "round": 3,
+    "objective": 23472.93
+   },
+   {
+    "round": 4,
+    "objective": 28408.97
+   },
+   {
+    "round": 5,
+    "objective": 21592.79
+   }
+  ],
+  "final_objective": 21224.98,
+  "rounds_completed": 5,
+  "total_cuts": 25
+ },
+ {
+  "variant": "A-heuristic",
+  "wall_s": 1.1,
+  "incumbent_history": [
+   {
+    "round": 0,
+    "objective": 4530.5,
+    "warm_start": true
+   },
+   {
+    "round": 1,
+    "objective": 35685.37
+   },
+   {
+    "round": 2,
+    "objective": 21224.98
+   },
+   {
+    "round": 3,
+    "objective": 23472.93
+   },
+   {
+    "round": 4,
+    "objective": 28408.97
+   },
+   {
+    "round": 5,
+    "objective": 21592.79
+   }
+  ],
+  "final_objective": 4530.5,
+  "rounds_completed": 5,
+  "total_cuts": 25
+ },
+ {
+  "variant": "A-gnn (centrality proxy, not trained HGNN)",
+  "wall_s": 1.1,
+  "incumbent_history": [
+   {
+    "round": 0,
+    "objective": 4655.66,
+    "warm_start": true
+   },
+   {
+    "round": 1,
+    "objective": 35685.37
+   },
+   {
+    "round": 2,
+    "objective": 21224.98
+   },
+   {
+    "round": 3,
+    "objective": 23472.93
+   },
+   {
+    "round": 4,
+    "objective": 28408.97
+   },
+   {
+    "round": 5,
+    "objective": 21592.79
+   }
+  ],
+  "final_objective": 4655.66,
+  "rounds_completed": 5,
+  "total_cuts": 25,
+  "note": "Simulated via betweenness centrality; real trained HGNN pending"
+ }
+]
