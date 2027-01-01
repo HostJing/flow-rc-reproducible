@@ -1,0 +1,44 @@
+{
+ "city": "shenzhen_nanshan",
+ "rounds": 3,
+ "history": [
+  {
+   "it": 0,
+   "lb": 0.0,
+   "second_stage_sim": 62.09912164097048,
+   "unserved_sim": 0.0,
+   "cuts": 2,
+   "loss_cuts": 0,
+   "added": 2,
+   "n_corr": 0,
+   "elapsed": 7.582851409912109
+  },
+  {
+   "it": 1,
+   "lb": 16.0,
+   "second_stage_sim": 60.41527265799175,
+   "unserved_sim": 0.0,
+   "cuts": 3,
+   "loss_cuts": 0,
+   "added": 1,
+   "n_corr": 1,
+   "elapsed": 15.024036169052124
+  },
+  {
+   "it": 2,
+   "lb": 16.0,
+   "second_stage_sim": 61.68384898297873,
+   "unserved_sim": 0.0,
+   "cuts": 4,
+   "loss_cuts": 0,
+   "added": 1,
+   "n_corr": 1,
+   "elapsed": 22.49325656890869
+  }
+ ],
+ "total_cuts": 4,
+ "total_loss_cuts": 0,
+ "eta": 5.0,
+ "alpha": 0.9,
+ "wall_s": 22.493311405181885
+}
