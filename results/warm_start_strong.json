@@ -1,0 +1,26 @@
+{
+ "warm": {
+  "8929a41a9bbffff_0|8929a41a9a7ffff_0": 1,
+  "8929a41a9a7ffff_0|8929a4034d7ffff_0": 1,
+  "8929a4100d7ffff_0|8929a4100dbffff_0": 1,
+  "8929a4100dbffff_0|8929a4106a3ffff_0": 1,
+  "8929a41ad6bffff_0|8929a41a99bffff_0": 1,
+  "8929a41a99bffff_0|8929a41a9bbffff_0": 1,
+  "8929a413357ffff_0|8929a41335bffff_0": 1,
+  "8929a41009bffff_0|8929a4100d7ffff_0": 1,
+  "8929a41a99bffff_1|8929a41a99bffff_0": 1,
+  "8929a41a99bffff_0|8929a41a99bffff_1": 1,
+  "8929a41a99bffff_1|8929a41a9bbffff_1": 1,
+  "8929a41a9bbffff_1|8929a41a9bbffff_0": 1
+ },
+ "scores_top5": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cost_none": 1421514.4695231854,
+ "cost_warm": 1421292.8375986572,
+ "cost_rand": 1420395.3519286495
+}
