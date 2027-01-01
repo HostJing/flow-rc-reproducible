@@ -1,0 +1,62 @@
+[
+ {
+  "seed": 0,
+  "J_milp": 4728.9713,
+  "J_benders": 4965.21,
+  "match": false
+ },
+ {
+  "seed": 1,
+  "J_milp": 819.4245,
+  "J_benders": 972.98,
+  "match": false
+ },
+ {
+  "seed": 2,
+  "J_milp": 3094.8676,
+  "J_benders": 2984.34,
+  "match": false
+ },
+ {
+  "seed": 3,
+  "J_milp": 3685.6462,
+  "J_benders": 5371.32,
+  "match": false
+ },
+ {
+  "seed": 4,
+  "J_milp": 1270.0066,
+  "J_benders": 1270.01,
+  "match": true
+ },
+ {
+  "seed": 5,
+  "J_milp": 3734.7333,
+  "J_benders": 3683.22,
+  "match": false
+ },
+ {
+  "seed": 6,
+  "J_milp": 1837.6906,
+  "J_benders": 1201.18,
+  "match": false
+ },
+ {
+  "seed": 7,
+  "J_milp": 27.0895,
+  "J_benders": 26.0,
+  "match": false
+ },
+ {
+  "seed": 8,
+  "J_milp": 2199.8977,
+  "J_benders": 2041.82,
+  "match": false
+ },
+ {
+  "seed": 9,
+  "J_milp": 2080.5513,
+  "J_benders": 1246.57,
+  "match": false
+ }
+]
