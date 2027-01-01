@@ -1,0 +1,62 @@
+[
+ {
+  "seed": 0,
+  "J_milp": 3830.301,
+  "n_evaluated": 28,
+  "n_corr": 2
+ },
+ {
+  "seed": 1,
+  "J_milp": 662.4647,
+  "n_evaluated": 35,
+  "n_corr": 3
+ },
+ {
+  "seed": 2,
+  "J_milp": 2596.3676,
+  "n_evaluated": 39,
+  "n_corr": 4
+ },
+ {
+  "seed": 3,
+  "J_milp": 2787.1883,
+  "n_evaluated": 26,
+  "n_corr": 2
+ },
+ {
+  "seed": 4,
+  "J_milp": 1270.0066,
+  "n_evaluated": 32,
+  "n_corr": 3
+ },
+ {
+  "seed": 5,
+  "J_milp": 3253.5272,
+  "n_evaluated": 22,
+  "n_corr": 2
+ },
+ {
+  "seed": 6,
+  "J_milp": 1369.8966,
+  "n_evaluated": 35,
+  "n_corr": 3
+ },
+ {
+  "seed": 7,
+  "J_milp": 27.0895,
+  "n_evaluated": 35,
+  "n_corr": 3
+ },
+ {
+  "seed": 8,
+  "J_milp": 1700.8977,
+  "n_evaluated": 35,
+  "n_corr": 3
+ },
+ {
+  "seed": 9,
+  "J_milp": 1416.5512,
+  "n_evaluated": 32,
+  "n_corr": 3
+ }
+]
