@@ -1,0 +1,26 @@
+[
+ {
+  "variant": "A1 eta=0",
+  "eta": 0.0,
+  "mean_served": 0.0139,
+  "worst_unserved": 0.9892,
+  "n_corr": 10,
+  "wall_s": 30.0
+ },
+ {
+  "variant": "A5 eta=5",
+  "eta": 5.0,
+  "mean_served": 0.0139,
+  "worst_unserved": 0.9892,
+  "n_corr": 10,
+  "wall_s": 22.4
+ },
+ {
+  "variant": "A9b eta=20",
+  "eta": 20.0,
+  "mean_served": 0.0135,
+  "worst_unserved": 0.9892,
+  "n_corr": 10,
+  "wall_s": 26.2
+ }
+]
