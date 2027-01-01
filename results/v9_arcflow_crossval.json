@@ -1,0 +1,72 @@
+[
+ {
+  "seed": 0,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 1,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 2,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 3,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 4,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 5,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 6,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 7,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 8,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ },
+ {
+  "seed": 9,
+  "J_milp": 5.0,
+  "J_benders": Infinity,
+  "iters": 1,
+  "match": false
+ }
+]
