@@ -1,0 +1,22 @@
+{
+ "variants": [
+  {
+   "variant": "A1",
+   "eta": 0.0,
+   "objective": 80781.1,
+   "mean_served": 0.4028,
+   "cvar_loss": 0.6468,
+   "worst_loss": 0.6468,
+   "n_corr": 2
+  },
+  {
+   "variant": "A9",
+   "eta": 20.0,
+   "objective": 80913.46,
+   "mean_served": 0.4028,
+   "cvar_loss": 0.6468,
+   "worst_loss": 0.6468,
+   "n_corr": 2
+  }
+ ]
+}
