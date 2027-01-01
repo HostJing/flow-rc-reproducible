@@ -1,0 +1,17 @@
+{
+ "ind-trained": {
+  "served_on_ind": 0.176,
+  "served_on_spat": 0.096,
+  "worst_ind": 0.165,
+  "worst_spat": 0.084,
+  "n_corr": 28
+ },
+ "spat-trained": {
+  "served_on_ind": 0.197,
+  "served_on_spat": 0.118,
+  "worst_ind": 0.188,
+  "worst_spat": 0.105,
+  "n_corr": 28
+ },
+ "topology_jaccard": 0.5
+}
