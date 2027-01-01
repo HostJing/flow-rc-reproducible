@@ -1,0 +1,170 @@
+{
+ "almaty_center": {
+  "city": "almaty_center",
+  "n_od": 18,
+  "n_cand": 80,
+  "n_ff": 518,
+  "curve": [
+   {
+    "k": 0,
+    "cost": 358553.0,
+    "served": 0.131
+   },
+   {
+    "k": 10,
+    "cost": 295004.3,
+    "served": 0.286
+   },
+   {
+    "k": 20,
+    "cost": 253277.2,
+    "served": 0.387
+   },
+   {
+    "k": 40,
+    "cost": 165293.0,
+    "served": 0.6
+   }
+  ]
+ },
+ "oakland_alameda": {
+  "city": "oakland_alameda",
+  "n_od": 14,
+  "n_cand": 56,
+  "n_ff": 1188,
+  "curve": [
+   {
+    "k": 0,
+    "cost": 1690380.9,
+    "served": 0.012
+   },
+   {
+    "k": 10,
+    "cost": 1631818.0,
+    "served": 0.046
+   },
+   {
+    "k": 20,
+    "cost": 1576604.0,
+    "served": 0.078
+   },
+   {
+    "k": 40,
+    "cost": 1428036.6,
+    "served": 0.165
+   }
+  ]
+ },
+ "shenzhen_nanshan": {
+  "city": "shenzhen_nanshan",
+  "n_od": 13,
+  "n_cand": 80,
+  "n_ff": 1624,
+  "curve": [
+   {
+    "k": 0,
+    "cost": 544860.6,
+    "served": 0.069
+   },
+   {
+    "k": 10,
+    "cost": 445730.5,
+    "served": 0.239
+   },
+   {
+    "k": 20,
+    "cost": 410392.6,
+    "served": 0.299
+   },
+   {
+    "k": 40,
+    "cost": 123949.7,
+    "served": 0.789
+   }
+  ]
+ },
+ "new_york": {
+  "city": "new_york",
+  "n_od": 15,
+  "n_cand": 55,
+  "n_ff": 738,
+  "curve": [
+   {
+    "k": 0,
+    "cost": 986401.0,
+    "served": 0.019
+   },
+   {
+    "k": 10,
+    "cost": 922836.0,
+    "served": 0.082
+   },
+   {
+    "k": 20,
+    "cost": 863044.0,
+    "served": 0.142
+   },
+   {
+    "k": 40,
+    "cost": 799250.7,
+    "served": 0.205
+   }
+  ]
+ },
+ "san_diego": {
+  "city": "san_diego",
+  "n_od": 38,
+  "n_cand": 80,
+  "n_ff": 2204,
+  "curve": [
+   {
+    "k": 0,
+    "cost": 1067472.9,
+    "served": 0.026
+   },
+   {
+    "k": 10,
+    "cost": 1066855.0,
+    "served": 0.026
+   },
+   {
+    "k": 20,
+    "cost": 1063728.7,
+    "served": 0.029
+   },
+   {
+    "k": 40,
+    "cost": 1008126.2,
+    "served": 0.08
+   }
+  ]
+ },
+ "los_angeles": {
+  "city": "los_angeles",
+  "n_od": 17,
+  "n_cand": 68,
+  "n_ff": 588,
+  "curve": [
+   {
+    "k": 0,
+    "cost": 438552.2,
+    "served": 0.072
+   },
+   {
+    "k": 10,
+    "cost": 413379.0,
+    "served": 0.126
+   },
+   {
+    "k": 20,
+    "cost": 359385.6,
+    "served": 0.24
+   },
+   {
+    "k": 40,
+    "cost": 186034.4,
+    "served": 0.608
+   }
+  ]
+ }
+}
