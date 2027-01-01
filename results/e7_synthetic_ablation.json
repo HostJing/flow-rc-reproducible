@@ -1,0 +1,20 @@
+{
+ "A1 Benders eta=0 cold": {
+  "incumbent_90s": 1639861.0,
+  "t_hist_len": 12,
+  "wall_s": 106.3,
+  "warm_served_proxy": 0.149
+ },
+ "A5 CVaR eta=5 cold": {
+  "incumbent_90s": 1704922.7,
+  "t_hist_len": 12,
+  "wall_s": 92.5,
+  "warm_served_proxy": 0.149
+ },
+ "A9 FLOW-RC eta=5 warm": {
+  "incumbent_90s": 1704922.7,
+  "t_hist_len": 13,
+  "wall_s": 100.6,
+  "warm_served_proxy": 0.195
+ }
+}
